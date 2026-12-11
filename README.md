@@ -1,3 +1,13 @@
+
+<p align="right">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/English-111111?style=for-the-badge&logo=googletranslate&logoColor=white" />
+  </a>
+  <a href="README.pt-BR.md">
+    <img src="https://img.shields.io/badge/Português-111111?style=for-the-badge&logo=googletranslate&logoColor=white" />
+  </a>
+</p>
+
 # Hi 👋, I'm Vinicius Yuzo Ishi.
 
 🚀 Developer focused on **SaaS, dashboards and automation**  
