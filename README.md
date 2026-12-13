@@ -94,12 +94,4 @@ Ferramenta de automação para processar vídeos adicionando logotipos e telas f
 
 ---
 
-## 📈 Estatísticas do GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ViniciusYuzoIshi&show_icons=true&theme=dark" />
-</p>
-
----
-
 ⭐ Fique à vontade para explorar meus repositórios e entrar em contato caso queira desenvolver algo juntos.
