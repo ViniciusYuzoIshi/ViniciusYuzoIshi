@@ -46,42 +46,33 @@ Estudante de Engenharia de Software e técnico em Informática pelo Senac Em bus
 
 ## 📌 Projetos em Destaque
 
-### 🔹 Dashboard de Gerenciamento de Incidentes
+### 🔹 Adatech — Plataforma de E-commerce
 
-Painel administrativo para registrar, gerenciar e acompanhar incidentes com uma interface profissional.
+Plataforma web de comércio eletrônico desenvolvida como projeto acadêmico.
 
-- Operações CRUD com controle de permissões
-- Dashboard organizado e filtros
-- Dados preparados para exportação
-- Interface limpa e responsiva
+- Cadastro e autenticação de usuários
+- Catálogo de produtos e carrinho de compras
+- Integração com Mercado Pago
+- Painel administrativo e operações CRUD
 
-**Tecnologias:** JavaScript, Backend, Banco de Dados
+**Tecnologias:** PHP, JavaScript, HTML, CSS, MySQL
 
----
-
-### 🔹 Aplicação Web para Importação e Edição de Planilhas
-
-Aplicação web para enviar, visualizar, editar e exportar planilhas.
-
-- Importação e visualização de arquivos Excel
-- Edição de linhas e colunas
-- Exportação de planilhas atualizadas
-- Interface focada na usabilidade
-
-**Tecnologias:** Python, Flask, Excel
+[🔗 Ver repositório](https://github.com/ViniciusYuzoIshi/Adatech)
 
 ---
 
-### 🔹 Automação de Sobreposição de Vídeos (FFmpeg)
+### 🔹 Bloco Boom — Jogo de Puzzle
 
-Ferramenta de automação para processar vídeos adicionando logotipos e telas finais.
+Jogo de puzzle inspirado em Tetris e Block Blast, desenvolvido como projeto pessoal.
 
-- Pipeline de processamento com FFmpeg
-- Sobreposições automatizadas
-- Fluxo de envio e processamento
-- Desempenho otimizado
+- Posicionamento e organização de blocos
+- Mecânica de formação e eliminação de linhas
+- Sistema de pontuação
+- Lógica de jogo e interatividade no navegador
 
-**Tecnologias:** FFmpeg, Automação, Aplicação Web
+**Tecnologias:** HTML5, CSS3, JavaScript
+
+[🔗 Ver repositório](https://github.com/ViniciusYuzoIshi/Bloco-Boom)
 
 ---
 
