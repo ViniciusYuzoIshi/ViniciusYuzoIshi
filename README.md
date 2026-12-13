@@ -16,6 +16,9 @@ Estudante de Engenharia de Software e técnico em Informática pelo Senac Em bus
   <a href="https://wa.me/5511992770196" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
+  <a href="https://www.linkedin.com/in/vinicius-ishi-27640033b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 
 ---
