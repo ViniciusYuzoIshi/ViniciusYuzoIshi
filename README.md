@@ -23,18 +23,6 @@ Estudante de Engenharia de Software e técnico em Informática pelo Senac Em bus
 
 ---
 
-## 🧠 O que eu faço
-
-- 🚀 Desenvolvimento de SaaS e sistemas escaláveis
-- ⚡ Otimização de desempenho
-- 🧩 Arquitetura limpa e design de sistemas
-- 🔐 APIs seguras e autenticação
-- 💳 Pagamentos, assinaturas e regras de negócio
-- 🤖 Automação e integrações
-- 📊 Dashboards e análise de dados
-
----
-
 ## 🛠 Tecnologias
 
 ### Linguagens de Programação
