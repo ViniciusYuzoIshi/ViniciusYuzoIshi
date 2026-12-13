@@ -1,11 +1,6 @@
-# Olá 👋, eu sou Vinicius Yuzo Ishi.
+# Olá, eu sou Vinicius Yuzo Ishi.
 
-🚀 Desenvolvedor focado em **SaaS, dashboards e automação**  
-🇧🇷 Brasil
-
-Desenvolvo sistemas web escaláveis e produtos SaaS com foco em **arquitetura limpa**, **desempenho**, **regras de negócio** e **interfaces profissionais**.
-
-Gosto de transformar problemas complexos em soluções simples, eficientes e confiáveis.
+Estudante de Engenharia de Software e técnico em Informática pelo Senac Em busca do primeiro estágio em Desenvolvimento Back-end / Tecnologia da Informação. Formação que combina programação, banco de dados, redes e hardware, com projetos práticos publicados no GitHub. Inglês e japonês intermediários.
 
 ---
 
