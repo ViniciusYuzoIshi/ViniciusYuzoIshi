@@ -7,15 +7,6 @@ Estudante de Engenharia de Software e técnico em Informática pelo Senac Em bus
 ## 🌍 Onde me encontrar
 
 <p align="left">
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/English-111111?style=for-the-badge&logo=googletranslate&logoColor=white"/>
-  </a>
-  <a href="README.pt-BR.md">
-    <img src="https://img.shields.io/badge/Português-25D366?style=for-the-badge&logo=googletranslate&logoColor=white"/>
-  </a>
-</p>
-
-<p align="left">
   <a href="https://github.com/ViniciusYuzoIshi" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
